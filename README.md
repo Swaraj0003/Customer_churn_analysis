@@ -165,13 +165,11 @@ A suggested repository layout:
 telco-customer-churn/
 │
 ├── data/
-│   └── README.md                 # Dataset source and download instructions
+│└── README.md                 # Dataset source and download instructions
 │
-├── notebooks/
-│   └── telco_churn_analysis.ipynb
+│└── telco_churn_analysis.ipynb
 │
-├── models/
-│   └── customer_churn_model.joblib
+│└── customer_churn_model.joblib
 │
 ├── reports/
 │   └── power_bi_dashboard/       # Dashboard screenshots or report notes
@@ -274,7 +272,7 @@ engineering and column order exactly.
 
 **Swaraj Soman**
 
-GitHub: [Swaraj0003](https://github.com/Swaraj0003)
+GitHub:(https://github.com/Swaraj0003)
 
 ------------------------------------------------------------------------
 
