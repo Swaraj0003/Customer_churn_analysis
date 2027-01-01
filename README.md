@@ -268,6 +268,8 @@ engineering and column order exactly.
     campaign-capacity assumptions.
 -   Add model monitoring and a retraining workflow.
 
+<img width="2606" height="1472" alt="Telco_Churn_Dashboard" src="https://github.com/user-attachments/assets/8570378e-d892-4e22-818a-562dad47083d" />
+
 ## Author
 
 **Swaraj Soman**
